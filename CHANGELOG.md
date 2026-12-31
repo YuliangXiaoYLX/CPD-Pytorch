@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [1.0.1] - 2026-12-31
+
+### Changed
+
+- Updated the package description and keywords shown on PyPI. The code is unchanged.
+
 ## [1.0.0] - 2026-09-29
 
 First release on PyPI. The code was rewritten; see the
@@ -85,5 +91,6 @@ First release on PyPI. The code was rewritten; see the
 - Initial PyTorch port of pycpd: rigid, affine, deformable and constrained deformable
   registration.
 
+[1.0.1]: https://github.com/YuliangXiaoYLX/CPD-Pytorch/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/YuliangXiaoYLX/CPD-Pytorch/compare/0fd2ec5...v1.0.0
 [0.0.1]: https://github.com/YuliangXiaoYLX/CPD-Pytorch/tree/0fd2ec5

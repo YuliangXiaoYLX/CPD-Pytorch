@@ -88,7 +88,7 @@ Please cite both the Coherent Point Drift paper and this library:
   author  = {Xiao, Yuliang},
   title   = {{CPD-PyTorch}: Coherent Point Drift Point Set Registration in {PyTorch}},
   year    = {2026},
-  version = {1.0.0},
+  version = {1.0.1},
   url     = {https://github.com/YuliangXiaoYLX/CPD-Pytorch},
   license = {Apache-2.0}
 }

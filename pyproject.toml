@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "cpd-pytorch"
 dynamic = ["version", "readme"]
-description = "Coherent Point Drift (CPD) point set registration in PyTorch: rigid, affine and deformable, on CPU or GPU."
+description = "Coherent Point Drift (CPD) point cloud registration in PyTorch: rigid, affine and deformable, with batching, on CPU, CUDA or Apple GPUs."
 license = "Apache-2.0"
 license-files = ["LICENSE", "NOTICE"]
 requires-python = ">=3.8"
@@ -14,10 +14,12 @@ keywords = [
   "coherent point drift",
   "cpd",
   "point cloud",
+  "point cloud registration",
   "point set registration",
   "non-rigid registration",
   "pytorch",
   "gpu",
+  "medical imaging",
 ]
 classifiers = [
   "Development Status :: 5 - Production/Stable",
