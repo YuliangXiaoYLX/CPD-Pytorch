@@ -66,6 +66,8 @@ computation for point sets of 100,000 points.
 
 ## News
 
+- **2026-12 — CPD-PyTorch 1.0.1.** Updates the package description and keywords on PyPI;
+  the code is unchanged from 1.0.0.
 - **2026-09 — CPD-PyTorch 1.0.** A rewrite, published on PyPI as `cpd-pytorch`
   ([#3](https://github.com/YuliangXiaoYLX/CPD-Pytorch/issues/3)): CUDA and Apple GPUs with a `dtype` argument for float32 or float64
   ([#4](https://github.com/YuliangXiaoYLX/CPD-Pytorch/issues/4), building on [#2](https://github.com/YuliangXiaoYLX/CPD-Pytorch/pull/2)), batched registration, a block-wise
@@ -87,7 +89,7 @@ computation for point sets of 100,000 points.
 - **Large point sets**: memory grows linearly with the number of points, not quadratically.
 - **Correspondences**: the most probable source point for every target point.
 - **Verified**: matches pycpd to 1e-8 in float64; tested on Python 3.8-3.14 with PyTorch
-  1.10-2.14 on Linux, macOS and Windows, and on CUDA and Apple GPUs.
+  1.10-2.16 on Linux, macOS and Windows, and on CUDA and Apple GPUs.
 
 ## Installation
 
